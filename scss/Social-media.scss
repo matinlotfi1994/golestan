@@ -1,0 +1,25 @@
+.social-media{
+    width: 100%;
+    height: fit-content;
+    background-color: #EEEFEF;
+    height: 95px;
+    margin-top: 90px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    img{
+        width: 55px;
+        height: 55px;
+        border-radius: 50%;
+        filter: grayscale(100%);
+        opacity: 50%;
+        cursor: pointer;
+        transition: 500ms;
+        &:hover{
+            filter: unset;
+            opacity: unset;
+        }
+    }
+}
